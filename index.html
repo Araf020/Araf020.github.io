@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md. Arafat Hossain | Computer Architecture, Hardware Security and ML</title>
+<meta name="description" content="Md. Arafat Hossain: M.Sc. student at BUET working on RTL design and verification, hardware security and machine learning for intelligent vehicle systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --blue: #0393de;
+    --blue-dark: #02709f;
+    --text: #333333;
+    --muted: #5d5d5d;
+    --line: #e3e8ec;
+    --bg: #ffffff;
+    --soft: #f5f9fc;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.6 "Source Sans 3", "Trebuchet MS", system-ui, sans-serif;
+  }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  nav {
+    position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.95);
+    backdrop-filter: blur(6px); border-bottom: 1px solid var(--line);
+  }
+  nav .inner {
+    max-width: 920px; margin: 0 auto; padding: 12px 24px;
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  }
+  nav .brand { font-family: Roboto, sans-serif; font-weight: 700; color: var(--text); }
+  nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 18px; margin: 0; padding: 0; font-size: 15px; }
+  nav ul a { color: var(--muted); }
+  nav ul a:hover { color: var(--blue); text-decoration: none; }
+
+  main { max-width: 920px; margin: 0 auto; padding: 0 24px 64px; }
+
+  header.hero { padding: 56px 0 32px; display: grid; gap: 8px; }
+  .hero h1 {
+    font-family: Roboto, sans-serif; font-size: clamp(34px, 6vw, 48px);
+    line-height: 1.1; margin: 0; color: var(--text);
+  }
+  .hero .tag { color: var(--blue); font-weight: 600; letter-spacing: .04em; text-transform: uppercase; font-size: 14px; }
+  .hero p.lead { max-width: 720px; margin: 12px 0 4px; font-size: 18px; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  .btn {
+    display: inline-block; padding: 8px 16px; border: 1px solid var(--blue); border-radius: 6px;
+    font-size: 15px; font-weight: 600;
+  }
+  .btn.primary { background: var(--blue); color: #fff; }
+  .btn.primary:hover { background: var(--blue-dark); text-decoration: none; }
+  .btn:hover { text-decoration: none; background: var(--soft); }
+  .btn.primary:hover { background: var(--blue-dark); }
+
+  section { padding-top: 36px; scroll-margin-top: 60px; }
+  h2 {
+    font-family: Roboto, sans-serif; font-size: 22px; color: var(--blue);
+    text-transform: uppercase; letter-spacing: .03em; margin: 0 0 18px;
+    display: flex; align-items: center; gap: 14px;
+  }
+  h2::after { content: ""; flex: 1; height: 2px; background: var(--blue); opacity: .85; }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+  .chips li { background: var(--soft); border: 1px solid #d6e9f5; color: #22506b; padding: 4px 12px; border-radius: 999px; font-size: 15px; }
+
+  .entry { padding: 16px 0; border-bottom: 1px solid var(--line); }
+  .entry:last-child { border-bottom: 0; }
+  .entry .head { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: baseline; }
+  .entry h3 { font-family: Roboto, sans-serif; font-size: 18px; margin: 0; color: #414141; }
+  .entry .when { color: var(--muted); font-style: italic; font-size: 15px; white-space: nowrap; }
+  .entry .sub { color: var(--muted); font-style: italic; font-size: 15px; margin: 2px 0 8px; }
+  .entry ul { margin: 6px 0 0; padding-left: 20px; }
+  .entry li { margin: 4px 0; }
+  .entry li::marker { color: var(--blue); }
+  .status { display: inline-block; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .05em;
+    color: var(--blue-dark); background: #e6f4fc; border-radius: 4px; padding: 1px 8px; margin-left: 8px; vertical-align: middle; font-style: normal; }
+
+  .skills { display: grid; grid-template-columns: 220px 1fr; gap: 10px 20px; margin: 0; }
+  .skills dt { font-weight: 600; color: #414141; }
+  .skills dd { margin: 0; }
+
+  footer { border-top: 1px solid var(--line); margin-top: 56px; padding: 24px; text-align: center; color: var(--muted); font-size: 14px; }
+
+  @media (max-width: 640px) {
+    nav ul { display: none; }
+    .skills { grid-template-columns: 1fr; gap: 2px; }
+    .skills dd { margin-bottom: 10px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="inner">
+    <a class="brand" href="#top">Md. Arafat Hossain</a>
+    <ul>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="top">
+  <header class="hero">
+    <div class="tag">Computer Science and Engineering, BUET</div>
+    <h1>Md. Arafat Hossain</h1>
+    <p class="lead">I am an M.Sc. student at Bangladesh University of Engineering and Technology (BUET) with hands-on RTL design and verification experience, including MIPS and RISC-V processor cores, and 3+ years building performance-critical production software. I want to build computer systems that are secure by design without giving up efficiency.</p>
+    <div class="links">
+      <a class="btn primary" href="Md_Arafat_Hossain_CV.pdf">Download CV</a>
+      <a class="btn" href="mailto:arafat.hossain.17050@gmail.com">Email</a>
+      <a class="btn" href="https://github.com/Araf020">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/md-arafat-hossain-138a5a206/">LinkedIn</a>
+    </div>
+  </header>
+
+  <section id="interests">
+    <h2>Research Interests</h2>
+    <ul class="chips">
+      <li>Computer architecture</li>
+      <li>Hardware security</li>
+      <li>Microarchitectural side channels and defenses</li>
+      <li>Secure and efficient hardware for ML</li>
+      <li>Digital and VLSI design</li>
+      <li>AI-assisted hardware design and verification</li>
+      <li>ML for intelligent vehicle systems</li>
+      <li>Hardware&ndash;software co-design</li>
+    </ul>
+  </section>
+
+  <section id="research">
+    <h2>Research Experience</h2>
+
+    <div class="entry">
+      <div class="head"><h3>LLM-Guided RTL Design and Verification <span class="status">Ongoing</span></h3><span class="when">Apr 2026 &ndash; Present</span></div>
+      <div class="sub">VLSI Engineer, BIRDI Grant Project (EOI 122), BUET &middot; Supervisor: Dr. Chowdhury Mohammad Rakin Haider</div>
+      <ul>
+        <li>Contribute to a grant-funded project applying large language models (LLMs) to VLSI design and verification, aiming to make hardware development more cost-effective.</li>
+        <li>Wrote a large set of SystemVerilog RTL modules and testbenches, and helped build a golden dataset of industry-expert-recommended IP modules used to fine-tune and evaluate open-source LLMs.</li>
+        <li>Co-designed and verified a single-cycle MIPS processor and a pipelined RISC-V (RV32I) core in SystemVerilog with a team of designers.</li>
+        <li>Used Cadence and open-source EDA tools for simulation and verification. Results are not yet published.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="head"><h3>Machine Learning for Intelligent Vehicle Systems <span class="status">M.Sc. thesis</span></h3><span class="when">May 2026 &ndash; Present</span></div>
+      <div class="sub">Department of CSE, BUET &middot; Supervisor: Dr. Md. Shohrab Hossain, Professor</div>
+      <ul>
+        <li>Research self-supervised learning for intelligent vehicle systems, applying Joint Embedding Predictive Architectures (JEPA) to learn representations of driving scenes.</li>
+        <li>Focus on vehicle-infrastructure cooperative perception, working with the <a href="https://arxiv.org/abs/2305.05938">V2X-Seq</a> large-scale real-world sequential dataset.</li>
+        <li>Currently reviewing the literature to identify the research gap and formulate the problem.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="head"><h3>VLSI Layout Design of a Bidirectional Shift Register Using Open-Source EDA Tools</h3><span class="when">Aug 2022 &ndash; May 2023</span></div>
+      <div class="sub">Undergraduate Thesis, BUET &middot; Supervisor: Dr. Md. Mostofa Akbar, Professor</div>
+      <ul>
+        <li>Designed a parameterized bidirectional shift register in Verilog supporting linear and circular shifts, configurable for 8-bit and 16-bit widths.</li>
+        <li>Built a comprehensive Verilog testbench covering all shift modes and edge cases.</li>
+        <li>Took the design through a complete RTL-to-GDSII flow (synthesis, placement, routing, layout) with the open-source Qflow toolchain.</li>
+        <li>Analyzed power consumption across configurations to compare efficiency and identify optimization opportunities.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="entry">
+      <div class="head"><h3>M.Sc. Engg. in Computer Science and Engineering</h3><span class="when">Apr 2023 &ndash; Present</span></div>
+      <div class="sub">Bangladesh University of Engineering and Technology (BUET), Dhaka</div>
+      <ul>
+        <li>Thesis (in progress): Machine learning for intelligent vehicle systems, focusing on vehicle-infrastructure cooperative perception</li>
+        <li>Coursework: Network Security, Digital Forensics, Neural Networks, Wireless Ad Hoc Networks</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="head"><h3>B.Sc. in Computer Science and Engineering</h3><span class="when">May 2023</span></div>
+      <div class="sub">Bangladesh University of Engineering and Technology (BUET), Dhaka &middot; CGPA 3.30/4.00</div>
+      <ul>
+        <li>Coursework: Computer Architecture, Digital Logic Design, Microprocessors, Microcontrollers and Embedded Systems, Operating Systems, Computer Security, Compilers, Computer Networks, Artificial Intelligence</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Professional Experience</h2>
+    <div class="entry">
+      <div class="head"><h3>Software Engineer</h3><span class="when">Mar 2024 &ndash; Present</span></div>
+      <div class="sub"><a href="https://www.wsd.com/">WSD Group</a>, Bangladesh Development Center, Dhaka</div>
+      <ul>
+        <li>Develop and optimize Spring Boot microservices that ingest real-time market data from major indices (S&amp;P 500, Nasdaq) for financial clients.</li>
+        <li>Designed services that process high-frequency market data to generate structured financial documents used in investment decisions.</li>
+        <li>Built a scheduled background service that keeps lists of financial derivatives current from live data feeds.</li>
+        <li>Practice test-driven development and Agile delivery; take part in code reviews and mentoring.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="head"><h3>Software Programmer</h3><span class="when">Jun 2023 &ndash; Feb 2024</span></div>
+      <div class="sub">Grameen Bank, IT Division, Dhaka</div>
+      <ul>
+        <li>Developed and maintained a distributed micro-credit banking system (.NET) and a human resource management system (ASP.NET Core MVC, EF Core 6).</li>
+        <li>Built dynamic reporting and a custom payroll module that reduced salary-processing errors.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <dl class="skills">
+      <dt>Programming</dt><dd>C++ and C (strong foundation), Python, x86 Assembly, Java, C#, JavaScript</dd>
+      <dt>Hardware design and EDA</dt><dd>SystemVerilog, Verilog, Cadence tools, open-source EDA tools (Qflow RTL-to-GDSII flow), power analysis</dd>
+      <dt>Machine learning</dt><dd>PyTorch, TensorFlow, Keras, Hugging Face Transformers, scikit-learn, LangChain; fine-tuning open-source LLMs; deep learning and NLP</dd>
+      <dt>Systems and tools</dt><dd>Git, Docker, Kubernetes, Kafka, Redis, Jenkins, Linux, LaTeX</dd>
+    </dl>
+  </section>
+
+  <section id="projects">
+    <h2>Selected Projects</h2>
+    <div class="entry">
+      <div class="head"><h3><a href="https://github.com/Araf020/Personality-Prediction">Personality Prediction from Text</a></h3><span class="when">Machine Learning</span></div>
+      <ul><li>Classified personality types from text with a transformer model, using NLP techniques for feature extraction (Python).</li></ul>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>I am applying to PhD programs for Fall 2027 and am happy to talk about research in computer architecture, hardware security and secure ML systems.</p>
+    <p>
+      Email: <a href="mailto:arafat.hossain.17050@gmail.com">arafat.hossain.17050@gmail.com</a><br>
+      GitHub: <a href="https://github.com/Araf020">github.com/Araf020</a><br>
+      LinkedIn: <a href="https://www.linkedin.com/in/md-arafat-hossain-138a5a206/">Md. Arafat Hossain</a><br>
+      Location: Dhaka, Bangladesh
+    </p>
+  </section>
+</main>
+
+<footer>&copy; 2026 Md. Arafat Hossain</footer>
+
+</body>
+</html>
